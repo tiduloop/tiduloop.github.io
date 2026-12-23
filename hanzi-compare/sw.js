@@ -1,7 +1,7 @@
 // HanziCompare Offline PWA & Auto-Update Service Worker
 // BUILD_STAMP is updated automatically by install.sh on every deployment so installed apps
 // detect and activate updates in the background without ever needing re-installation.
-const BUILD_STAMP = "fe1c1aab2bae";
+const BUILD_STAMP = "e3f37977e748";
 const SCOPE_SLUG = (() => {
   try {
     const p = new URL(self.registration.scope).pathname.replace(/^\/+|\/+$/g, "");
@@ -25,7 +25,7 @@ const CORE_SHELL_ASSETS = [
   "./static-data/home-bootstrap.json",
 ];
 
-const LAZY_CHUNK_ASSETS = ["./assets/GraphEdgeFocusDock-ed726oGR.js", "./assets/GraphFiltersPopover-Bufc_h30.js", "./assets/GraphHelpPopover-BDPg3uS4.js", "./assets/TutorialOverlay-EX8ij0tn.js", "./assets/VisualDiffModal-CiswZfCd.js", "./assets/index-DOAfxtTQ.js", "./assets/index-DtUlkjrE.css", "./assets/vendor-icons-CyD9upBQ.js", "./assets/vendor-react-BqH9RPIO.js"];
+const LAZY_CHUNK_ASSETS = ["./assets/GraphEdgeFocusDock-BavF5QqK.js", "./assets/GraphFiltersPopover-BRtsT75w.js", "./assets/GraphHelpPopover-BDPg3uS4.js", "./assets/TutorialOverlay-EX8ij0tn.js", "./assets/VisualDiffModal-Cqe5YtFO.js", "./assets/index-BHNpmPN6.js", "./assets/index-DtUlkjrE.css", "./assets/vendor-icons-CyD9upBQ.js", "./assets/vendor-react-BqH9RPIO.js"];
 
 const BACKGROUND_DATA_ASSETS = [
   "./static-data/topology-chars.json",
