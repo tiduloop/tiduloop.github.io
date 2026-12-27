@@ -1,7 +1,7 @@
 // HanziCompare Offline PWA & Auto-Update Service Worker
 // BUILD_STAMP is updated automatically by install.sh on every deployment so installed apps
 // detect and activate updates in the background without ever needing re-installation.
-const BUILD_STAMP = "e557990e1540";
+const BUILD_STAMP = "6cee825b421c";
 const SCOPE_SLUG = (() => {
   try {
     const p = new URL(self.registration.scope).pathname.replace(/^\/+|\/+$/g, "");
@@ -25,7 +25,7 @@ const CORE_SHELL_ASSETS = [
   "./static-data/home-bootstrap.json",
 ];
 
-const LAZY_CHUNK_ASSETS = ["./assets/GraphEdgeFocusDock-EOdaw48N.js", "./assets/GraphFiltersPopover-3FLx9cuN.js", "./assets/GraphHelpPopover-BDPg3uS4.js", "./assets/TutorialOverlay-EX8ij0tn.js", "./assets/VisualDiffModal-5w2lyw6p.js", "./assets/WordDiffModal-ARa4nfrN.js", "./assets/index-0hQ96C0R.css", "./assets/index-ClTpwor6.js", "./assets/vendor-icons-CyD9upBQ.js", "./assets/vendor-react-BqH9RPIO.js"];
+const LAZY_CHUNK_ASSETS = ["./assets/GraphEdgeFocusDock-C976AYD7.js", "./assets/GraphFiltersPopover-CBKSqFwf.js", "./assets/GraphHelpPopover-BDPg3uS4.js", "./assets/TutorialOverlay-DVbu7WWk.js", "./assets/VisualDiffModal-CPhA-z9X.js", "./assets/WordDiffModal-BbkWnm1m.js", "./assets/index-DNl-bxs-.css", "./assets/index-tK25LOB6.js", "./assets/vendor-icons-CyD9upBQ.js", "./assets/vendor-react-BqH9RPIO.js"];
 
 const BACKGROUND_DATA_ASSETS = [
   "./static-data/topology-chars.json",
