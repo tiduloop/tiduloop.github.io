@@ -2,8 +2,8 @@
 // BUILD_STAMP (app shell + JS/CSS) and DATA_STAMP (topology JSON + stroke shards) are stamped
 // automatically by install.sh so UI-only deploys preserve the 13 MB offline dictionary cache
 // and installed iOS/mobile apps launch instantaneously without mid-session forced reloads.
-const BUILD_STAMP = "03b3dc9f45a3";
-const DATA_STAMP = "30b10ddd876a";
+const BUILD_STAMP = "848a7ee1dbfd";
+const DATA_STAMP = "0741e678cd64";
 const SCOPE_SLUG = (() => {
   try {
     const p = new URL(self.registration.scope).pathname.replace(/^\/+|\/+$/g, "");
@@ -28,7 +28,7 @@ const CORE_SHELL_ASSETS = [
 ];
 
 // Populated by install.sh with every content-hashed JS/CSS bundle in dist/assets/
-const LAZY_CHUNK_ASSETS = ["./assets/GraphEdgeFocusDock-CVAwNgRH.js", "./assets/GraphFiltersPopover-mGRv56S_.js", "./assets/GraphHelpPopover-BDPg3uS4.js", "./assets/TutorialOverlay-DVbu7WWk.js", "./assets/VisualDiffModal-CbiqrKkr.js", "./assets/WordDiffModal-CH5P8Hvn.js", "./assets/index-DNl-bxs-.css", "./assets/index-DlLSLtKE.js", "./assets/vendor-icons-CyD9upBQ.js", "./assets/vendor-react-BqH9RPIO.js"];
+const LAZY_CHUNK_ASSETS = ["./assets/GraphEdgeFocusDock-BSLfGdC2.js", "./assets/GraphFiltersPopover-C003h-dk.js", "./assets/GraphHelpPopover-BDPg3uS4.js", "./assets/TutorialOverlay-DVbu7WWk.js", "./assets/VisualDiffModal-DYN1imS8.js", "./assets/WordDiffModal-rR3GMXor.js", "./assets/index-B4EKvKZa.js", "./assets/index-DNl-bxs-.css", "./assets/vendor-icons-CyD9upBQ.js", "./assets/vendor-react-BqH9RPIO.js"];
 
 const CORE_DATA_ASSETS = [
   "./static-data/home-bootstrap.json",
