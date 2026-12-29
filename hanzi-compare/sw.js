@@ -3,7 +3,7 @@
 // automatically by install.sh so UI-only deploys preserve the 13 MB offline dictionary cache
 // and installed iOS/mobile apps launch instantaneously without mid-session forced reloads.
 const BUILD_STAMP = "848a7ee1dbfd";
-const DATA_STAMP = "0741e678cd64";
+const DATA_STAMP = "575a9402c8e7";
 const SCOPE_SLUG = (() => {
   try {
     const p = new URL(self.registration.scope).pathname.replace(/^\/+|\/+$/g, "");
